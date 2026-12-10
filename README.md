@@ -11,7 +11,17 @@
 
 A 2D action roguelike game that combines dinosaur-running gameplay with arena combat, character classes, special abilities, challenging enemies, and boss encounters.
 
-\<p align="center">   \<a href="[https://ishidaze.github.io/Game-something/](https://ishidaze.github.io/Game-something/)">     \<strong>▶ PLAY THE GAME\</strong>   \</a>   \&nbsp; • \&nbsp;   \<a href="[https://github.com/Ishidaze/Game-something](https://github.com/Ishidaze/Game-something)">     \<strong>VIEW SOURCE CODE\</strong>   \</a> \</p>
+
+<p align="center">
+  <a href="https://ishidaze.github.io/Game-something/">
+    <strong>▶ PLAY THE GAME</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Ishidaze/Game-something">
+    <strong>VIEW SOURCE CODE</strong>
+  </a>
+</p>
+
 
 ---
 
@@ -255,8 +265,9 @@ Created and developed as a personal game development project.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Thanks for checking out Dino Runner: Roguelike V5!\</strong>
-&#x20; \<br>
-&#x20; \<sub>Run • Fight • Survive • Repeat\</sub>
-\</p>
+<p align="center">
+  <strong>Thanks for checking out Dino Runner: Roguelike V5!</strong>
+  <br>
+  <sub>Run • Fight • Survive • Repeat</sub>
+</p>
+
