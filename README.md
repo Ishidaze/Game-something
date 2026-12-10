@@ -3,11 +3,6 @@
 ### Classes & Side Bosses
 
 **Run. Survive. Fight. Evolve.**
-# 🦖 Dino Runner: Roguelike V5
-
-### Classes & Side Bosses
-
-**Run. Survive. Fight. Evolve.**
 
 A 2D action roguelike game that combines dinosaur-running gameplay with arena combat, character classes, special abilities, challenging enemies, and boss encounters.
 
