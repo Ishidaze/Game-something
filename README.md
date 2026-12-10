@@ -6,7 +6,7 @@
 
 A 2D action roguelike game that combines dinosaur-running gameplay with arena combat, character classes, special abilities, challenging enemies, and boss encounters.
 
-\<p align="center">   \<a href="[https://Ishidaze.github.io/Game-something/](https://Ishidaze.github.io/Game-something/)">     \<strong>▶ PLAY THE GAME\</strong>   \</a>   \&nbsp; • \&nbsp;   \<a href="[https://github.com/Ishidaze/Game-something](https://github.com/Ishidaze/Game-something)">     \<strong>VIEW SOURCE CODE\</strong>   \</a> \</p>
+\<p align="center">   \<a href="[https://ishidaze.github.io/Game-something/](https://ishidaze.github.io/Game-something/)">     \<strong>▶ PLAY THE GAME\</strong>   \</a>   \&nbsp; • \&nbsp;   \<a href="[https://github.com/Ishidaze/Game-something](https://github.com/Ishidaze/Game-something)">     \<strong>VIEW SOURCE CODE\</strong>   \</a> \</p>
 
 ---
 
@@ -61,7 +61,7 @@ The project includes custom boss concepts such as **The Ego** and other original
 
 No local Python installation is required to play the published web version.
 
-[**▶ Launch Dino Runner: Roguelike V5**](https://Ishidaze.github.io/Game-something/)
+[**▶ Launch Dino Runner: Roguelike V5**](https://ishidaze.github.io/Game-something/)
 
 The game is hosted with GitHub Pages and packaged for the browser using Pygbag.
 
@@ -124,4 +124,8 @@ Created and developed as a personal game development project.
 
 ---
 
-\<p align="center">   \<strong>Thanks for checking out Dino Runner: Roguelike V5!\</strong>   \<br>   \<sub>Run • Fight • Survive • Repeat\</sub> \</p>
+\<p align="center">
+&#x20; \<strong>Thanks for checking out Dino Runner: Roguelike V5!\</strong>
+&#x20; \<br>
+&#x20; \<sub>Run • Fight • Survive • Repeat\</sub>
+\</p>
