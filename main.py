@@ -3816,10 +3816,12 @@ async def main():
         if app_state == APP_MENU:
             draw_main_menu(pygame.mouse.get_pos())
             pygame.display.flip()
+            await asyncio.sleep(0)
             continue
         if app_state == APP_PAUSED:
             draw_pause_menu(pygame.mouse.get_pos())
             pygame.display.flip()
+            await asyncio.sleep(0)
             continue
 
         keys = pygame.key.get_pressed()
